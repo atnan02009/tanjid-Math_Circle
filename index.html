@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tanjid Math Circle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(45deg,#1e3c72,#2a5298);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16325c;
+}
+
+.hidden{
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="loginBox">
+<h2 style="text-align:center">Tanjid Math Circle</h2>
+
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+<p id="msg" style="color:red;text-align:center"></p>
+</div>
+
+
+<div class="box hidden" id="dashboard">
+
+<h2 style="text-align:center">✅ Login Success</h2>
+
+<h3>📘 Higher Mathematics 1st Paper</h3>
+<ul>
+<li>Matrix and Determinant</li>
+<li>Vector</li>
+<li>Straight Line</li>
+<li>Circle</li>
+<li>Permutation and Combination</li>
+<li>Trigonometry</li>
+<li>Complex Number</li>
+</ul>
+
+<h3>📗 Higher Mathematics 2nd Paper</h3>
+<ul>
+<li>Limit and Continuity</li>
+<li>Differentiation</li>
+<li>Integration</li>
+<li>Application of Differentiation</li>
+<li>Differential Equation</li>
+<li>Statics</li>
+<li>Plane Motion</li>
+</ul>
+
+</div>
+
+<script>
+function login(){
+let u=document.getElementById("user").value;
+let p=document.getElementById("pass").value;
+
+if(u==="Tanjid" && p==="tanjid000"){
+document.getElementById("loginBox").classList.add("hidden");
+document.getElementById("dashboard").classList.remove("hidden");
+}
+else{
+document.getElementById("msg").innerText="Wrong Username or Password";
+}
+}
+</script>
+
+</body>
+</html>
